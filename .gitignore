@@ -1,0 +1,10 @@
+build
+WCT.jdebug
+WCT.jdebug.user
+.settings/
+.idea/
+.vscode/
+.clangd/
+.ideagit rm -r --cached .
+mx.scratch
+G4一键启动OpenOCD.bat
